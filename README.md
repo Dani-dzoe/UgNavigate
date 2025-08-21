@@ -4,7 +4,7 @@
 ```markdown
 # UGNavigate - Optimal Routing on University of Ghana Campus
 
-## 📌 Overview
+##  Overview
 UGNavigate is a Java console application that helps users find optimal walking routes between locations on the University of Ghana campus.
 
 It supports:
@@ -17,7 +17,7 @@ It supports:
 
 ---
 
-## 🚀 Features
+##  Features
 1. **Node listing** – View all campus landmarks with IDs.
 2. **Map printing** – See the adjacency list of the graph with distances.
 3. **Shortest route calculation** – Using Dijkstra’s Algorithm.
@@ -42,7 +42,7 @@ It supports:
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 ```
 
 UGNavigate/
@@ -56,6 +56,7 @@ UGNavigate/
 │   ├── Utils.java            # Haversine distance utility
 │   └── SampleData.java       # UG campus dataset
 └── README.md
+
 
 ````
 
@@ -71,24 +72,24 @@ UGNavigate/
 
 ---
 
-## ▶ Running the Project
+##  Running the Project
 
 
-### 1️⃣ Compile
+### Compile
 From the `UGNavigate` folder:
 ```bash
-javac src/*.java
+javac -d bin src/*.java
 ````
 
-### 2️⃣ Run
+### Run
 
 ```bash
-java -cp src AppMain
+java -cp bin AppMain
 ```
 
 ---
 
-## 📋 Menu Options
+## Menu Options
 
 When you run the app, you will see:
 
@@ -164,7 +165,7 @@ Choice: 2
 ```
 
 
-## 🧠 Extending the Project
+##  Extending the Project
 
 * **Add more landmarks** – Edit `SampleData.java` and add new `addNode()` and `addBi()` calls.
 * **Add real-time traffic** – Update edge weights dynamically from an API.
@@ -172,7 +173,7 @@ Choice: 2
 
 ---
 
-## 👨‍💻 Authors
+##  Authors
 
 * DCIT 204 Group Project
 * Developed in Java, University of Ghana
